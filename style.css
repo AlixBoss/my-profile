@@ -1,0 +1,140 @@
+/* ─── Reset & base ─── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+  background-color: #fafaf8;
+  color: #1a1a18;
+  max-width: 660px;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+
+/* ─── Titre principal ─── */
+h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 300;
+  font-size: 2.4rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-align: center;
+  margin-top: 3rem;
+  margin-bottom: 1.2rem;
+}
+
+/* ─── Photo de profil ─── */
+body > img {
+  display: block;
+  width: 108px;
+  height: 108px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid #c9a84c;
+  margin: 0 auto 1.2rem;
+}
+
+/* ─── Paragraphe d'intro ─── */
+body > p:first-of-type {
+  text-align: center;
+  max-width: 460px;
+  margin: 0 auto 0.6rem;
+  font-size: 14px;
+  line-height: 1.85;
+  color: #5a5a52;
+}
+
+body > p:first-of-type::after {
+  content: '';
+  display: block;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #c9a84c, transparent);
+  margin: 1.6rem auto 0;
+  max-width: 300px;
+}
+
+/* ─── Bouton LinkedIn ─── */
+body > a {
+  display: block;
+  width: fit-content;
+  margin: 1.4rem auto 3rem;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #8a6d2f;
+  border: 0.5px solid #c9a84c;
+  padding: 0.65rem 1.8rem;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+body > a:hover {
+  background: #c9a84c;
+  color: #fff;
+}
+
+/* ─── Titres de section ─── */
+h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  font-size: 1.15rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #1a1a18;
+  margin: 2.2rem 0 0.6rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 0.5px solid #d4c99a;
+}
+
+/* ─── Paragraphes ─── */
+p {
+  font-size: 14px;
+  color: #5a5a52;
+  line-height: 1.85;
+  font-weight: 300;
+  margin-bottom: 0.5rem;
+}
+
+/* ─── Réseaux sociaux ─── */
+ul {
+  list-style: none;
+  display: flex;
+  gap: 14px;
+  padding: 1.2rem 0 0;
+  margin: 0;
+}
+
+ul li a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 0.5px solid #d4c99a;
+  color: #9a8250;
+  font-size: 16px;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+ul li a:hover {
+  background: #c9a84c;
+  color: #fff;
+  border-color: #c9a84c;
+}
+
+/* ─── Responsive mobile ─── */
+@media (max-width: 480px) {
+  body {
+    padding: 0 1rem 3rem;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+}
